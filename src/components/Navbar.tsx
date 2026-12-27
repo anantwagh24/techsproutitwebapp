@@ -1,17 +1,21 @@
 import { useEffect, useState } from 'react';
 import { AnimatePresence, motion } from 'framer-motion';
-import { Menu, X } from 'lucide-react';
+import { Menu, Search, X } from 'lucide-react';
 import { COMPANY_INFO } from '../data/siteData';
+
+interface NavbarProps {
+  onOpenCommand: () => void;
+}
 
 const NAV_LINKS = [
   { label: 'About', href: '#about' },
   { label: 'Services', href: '#services' },
+  { label: 'Products', href: '#products' },
   { label: 'Methodology', href: '#methodology' },
   { label: 'Industries', href: '#industries' },
-  { label: 'Why Us', href: '#why-us' },
 ];
 
-export function Navbar() {
+export function Navbar({ onOpenCommand }: NavbarProps) {
   const [scrolled, setScrolled] = useState(false);
   const [mobileOpen, setMobileOpen] = useState(false);
   const [logoError, setLogoError] = useState(false);
@@ -71,13 +75,27 @@ export function Navbar() {
             ))}
           </nav>
 
-          <div className="flex items-center gap-3">
+          <div className="flex items-center gap-2.5">
+            <button
+              type="button"
+              onClick={onOpenCommand}
+              aria-label="Quick search"
+              className="hidden cursor-pointer items-center gap-2 rounded-full border border-black/8 bg-[#f5f5f7] px-3 py-1.5 text-xs font-medium text-[#6e6e73] transition hover:border-black/15 hover:text-[#1d1d1f] lg:inline-flex"
+            >
+              <Search className="h-3.5 w-3.5" />
+              <span>Quick Jump</span>
+              <kbd className="rounded bg-white px-1.5 py-0.5 font-[var(--font-mono)] text-[10px] text-[#86868b] shadow-2xs">
+                ⌘K
+              </kbd>
+            </button>
+
             <a
               href="#contact"
               className="hidden rounded-full bg-[#1d1d1f] px-4 py-2 text-[13px] font-semibold text-white transition hover:bg-[#333336] md:inline-flex"
             >
               Get in Touch
             </a>
+
             <button
               type="button"
               onClick={() => setMobileOpen((prev) => !prev)}

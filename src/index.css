@@ -3,6 +3,7 @@
 @theme {
   --font-display: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
   --font-sans: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
   --color-brand: #f26522;
   --color-brand-hover: #e05312;
   --color-ink: #1d1d1f;
@@ -22,4 +23,9 @@
     font-family: var(--font-display);
     letter-spacing: -0.03em;
   }
+}
+
+.bg-grid-pattern {
+  background-image: radial-gradient(rgba(29, 29, 31, 0.08) 1px, transparent 1px);
+  background-size: 24px 24px;
 }

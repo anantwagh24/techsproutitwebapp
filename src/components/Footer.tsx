@@ -18,6 +18,9 @@ export function Footer() {
           <a href="#services" className="transition hover:text-[#1d1d1f]">
             Services
           </a>
+          <a href="#products" className="transition hover:text-[#1d1d1f]">
+            Products
+          </a>
           <a href="#methodology" className="transition hover:text-[#1d1d1f]">
             Methodology
           </a>
