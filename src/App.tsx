@@ -10,6 +10,7 @@ import { WhyUsAndCta } from './components/WhyUsAndCta';
 import { ContactSection } from './components/ContactSection';
 import { Footer } from './components/Footer';
 import { CommandPalette } from './components/CommandPalette';
+import { WhatsAppButton } from './components/WhatsAppButton';
 
 export function App() {
   const [commandOpen, setCommandOpen] = useState(false);
@@ -33,14 +34,15 @@ export function App() {
       <CommandPalette open={commandOpen} onClose={() => setCommandOpen(false)} />
       <main>
         <Hero />
+        <ProductsShowcase />
         <About />
         <ServicesBento />
-        <ProductsShowcase />
         <Methodology />
         <Industries />
         <WhyUsAndCta />
         <ContactSection />
       </main>
+      <WhatsAppButton />
       <Footer />
     </div>
   );

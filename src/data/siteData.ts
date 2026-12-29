@@ -42,7 +42,7 @@ export const COMPANY_INFO = {
   name: 'Tech Sprout',
   legalName: 'Tech Sprout IT Pvt Ltd',
   tagline: 'Cultivating Talent, Growing Careers',
-  logoUrl: 'https://techsproutit.com/wp-content/uploads/2024/12/cropped-final.jpg',
+  logoUrl: '/logo.png',
   address: 'Smartworks, Pan Card Club Rd, Baner, Pune, Maharashtra 411045',
   email: 'jobs@techsproutit.com',
   phone: '+91 84829 50195',
